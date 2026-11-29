@@ -1,4 +1,4 @@
-erDiagram
+```erDiagram
   USERS {
     int id PK
     varchar name
@@ -91,3 +91,4 @@ erDiagram
   MEDIA ||--o{ PROFILE_MEDIA : attached_to
   BANDS ||--o{ BAND_MEDIA : has
   MEDIA ||--o{ BAND_MEDIA : attached_to
+```
