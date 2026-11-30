@@ -1,8 +1,11 @@
-import React from 'react'
+import { Outlet } from "react-router"
 
 function Auth() {
     return (
-        <div>Auth</div>
+        <>
+            <h1>Auth</h1>
+            <Outlet />
+        </>
     )
 }
 

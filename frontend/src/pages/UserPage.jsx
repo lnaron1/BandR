@@ -1,8 +1,9 @@
-import React from 'react'
+import { useParams } from 'react-router'
 
 function UserPage() {
+    let params = useParams();
     return (
-        <div>UserPage</div>
+        <div>UserPage {params.uid}</div>
     )
 }
 

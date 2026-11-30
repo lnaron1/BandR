@@ -55,11 +55,17 @@ graph LR
     ProfileHeader --> Contatcs
     ProfileHeader --> BandProfilepic
 ```
-### Settings
+### Dashboard
 ```mermaid
 graph LR
     App --> Navbar
-    App --> Settings
+    App --> Dashboard
+```
+### BandDashboard
+```mermaid
+graph LR
+    App --> Navbar
+    App --> BandDashboard
 ```
 # Drótvázak
 ### Home

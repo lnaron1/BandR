@@ -1,8 +1,9 @@
-import React from 'react'
+import { useParams } from "react-router"
 
 function BandPage() {
+    let params = useParams();
     return (
-        <div>BandPage</div>
+        <div>BandPage {params.bid}</div>
     )
 }
 
