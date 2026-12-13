@@ -24,6 +24,7 @@ A használat regisztrációhhoz kötött.
 |8F|A felhasználó tud bandékba csatlakozni|Fontos|
 |9F|A felhasználó tud fiókokat bejelenteni a moderátoroknak|Fontos|
 |10F|A moderátor tud fiókokat felfüggeszteni|Fontos|
+
 \
 **Nem funkcionális követelmények:**
 |Terület|Példa|
