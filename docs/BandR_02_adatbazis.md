@@ -188,7 +188,7 @@ Az adatbázis táblái és kapcsolatai az alábbi ábrán láthatók.
 
 Az adatbázis létrehozásához SQL DDL (Data Definition Language) parancsokat használunk.
 
-![A schema.sql fájl tartalmazza az adatbázis és az összes szükséges tábla létrehozásához szükséges SQL-parancsokat.](../backend/database/bandr.sql)
+![A bandr.sql fájl tartalmazza az adatbázis és az összes szükséges tábla létrehozásához szükséges SQL-parancsokat.](../backend/database/bandr.sql)
 
 A szkript tartalmazza:
 - Az adatbázis létrehozását.
@@ -198,8 +198,6 @@ A szkript tartalmazza:
 - Az egyedi megszorításokat.
 - A CASCADE és SET NULL szabályokat.
 - Az indexek létrehozását.
-
-**[IDE ILLESZD BE A PHPMYADMIN FELÜLETÉRŐL KÉSZÍTETT KÉPERNYŐKÉPET]**
 
 # Összegzés
 
